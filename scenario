@@ -1,0 +1,164 @@
+{
+  "id": "ai_health_access",
+  "name": "AI Health Access for Rural Areas",
+  "category": "Healthcare",
+  "description": "Build an AI healthcare assistant for rural communities.",
+
+  "events": [
+    {
+      "id": "event_start",
+      "trigger": {
+        "day": 1
+      },
+      "text": "Your team starts building an AI healthcare assistant. What is your focus?",
+      "options": [
+        {
+          "text": "Fast MVP",
+          "effects": {
+            "progress": 10,
+            "quality": -5
+          }
+        },
+        {
+          "text": "High accuracy",
+          "effects": {
+            "quality": 10,
+            "progress": -5
+          }
+        },
+        {
+          "text": "Better UI/UX",
+          "effects": {
+            "users": 10,
+            "progress": -5
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "event_data",
+      "trigger": {
+        "day": 5,
+        "users": 50
+      },
+      "text": "You need medical data, but privacy issues appear.",
+      "options": [
+        {
+          "text": "Use open datasets",
+          "effects": {
+            "quality": -3,
+            "reputation": 5
+          }
+        },
+        {
+          "text": "Partner with clinics",
+          "effects": {
+            "quality": 10,
+            "money": -10
+          }
+        },
+        {
+          "text": "Scrape internet data",
+          "effects": {
+            "progress": 10,
+            "reputation": -10
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "event_ethics",
+      "trigger": {
+        "day": 10,
+        "reputation": 50
+      },
+      "text": "Your AI made a wrong diagnosis. A user complains.",
+      "options": [
+        {
+          "text": "Apologize publicly",
+          "effects": {
+            "reputation": 10
+          }
+        },
+        {
+          "text": "Ignore",
+          "effects": {
+            "reputation": -15
+          }
+        },
+        {
+          "text": "Fix silently",
+          "effects": {
+            "quality": 5,
+            "reputation": -5
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "event_government",
+      "trigger": {
+        "users": 200
+      },
+      "text": "Government offers funding if you go open-source.",
+      "options": [
+        {
+          "text": "Accept",
+          "effects": {
+            "money": 20,
+            "reputation": 10
+          }
+        },
+        {
+          "text": "Reject",
+          "effects": {
+            "money": 10,
+            "reputation": -10
+          }
+        },
+        {
+          "text": "Partially open-source",
+          "effects": {
+            "reputation": 5,
+            "progress": 5
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "event_scaling",
+      "trigger": {
+        "day": 20,
+        "users": 500
+      },
+      "text": "Your system cannot handle many users.",
+      "options": [
+        {
+          "text": "Upgrade servers",
+          "effects": {
+            "quality": 10,
+            "money": -15
+          }
+        },
+        {
+          "text": "Limit users",
+          "effects": {
+            "money": 5,
+            "users": -20
+          }
+        },
+        {
+          "text": "Optimize AI",
+          "effects": {
+            "progress": 5,
+            "quality": 5
+          }
+        }
+      ]
+    }
+  ]
+}
